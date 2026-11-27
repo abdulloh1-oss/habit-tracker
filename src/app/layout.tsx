@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Odatlar trekeri",
-  description: "Odatlar trekeri",
+  title: "Odat trekeri",
+  description: "Odat trekeri sahifasi",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
