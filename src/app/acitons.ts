@@ -1,8 +1,7 @@
-type habitModel = {
-  id: string;
-  title: string;
-  goal: string;
-};
+"use server";
+import { HabitModel } from "./lib/types";
 
-export type { habitModel };
+export function FormData(data: HabitModel) {
+    
+}
 
