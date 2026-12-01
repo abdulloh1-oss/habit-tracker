@@ -1,3 +1,4 @@
+import { AddHabit } from "@/app/acitons";
 import { Suspense } from "react";
 
 const XATO_XABARLARI: Record<string, string> = {
@@ -5,12 +6,13 @@ const XATO_XABARLARI: Record<string, string> = {
   "bosh-nom": "Odat nomini kiriting",
 };
 
-const Props = { searchParams: Promise<{ xato?: string }> };
-
-async function NewHabitPage({ searchParams }: Props) {
+async function NewHabitPage({ searchParams }: Promise<{ xato?: string }>) {
   return (
     <div className="mx-auto my-12 max-w-md px-4">
-      <form className="flex flex-col gap-5 rounded-2xl border border-gray-200 bg-white p-7 shadow-xl shadow-black/5">
+      <form
+        action={AddHabit}
+        className="flex flex-col gap-5 rounded-2xl border border-gray-200 bg-white p-7 shadow-xl shadow-black/5"
+      >
         <h1 className="text-xl font-bold text-gray-900">Yangi odat</h1>
         <Suspense fallback={null}>
           <XatoXabari searchParams={searchParams} />
